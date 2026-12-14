@@ -1,27 +1,27 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-14",
  "org": {
   "name": "LeviMC",
-  "public_repos": 68,
-  "followers": 500,
-  "stars": 4074,
+  "public_repos": 69,
+  "followers": 511,
+  "stars": 4145,
   "public_members": 14,
-  "contributors": 102
+  "contributors": 113
  },
  "repos": {
   "LeviLamina": {
-   "stars": 1748,
-   "forks": 142,
+   "stars": 1767,
+   "forks": 143,
    "created": "2021-01-27",
    "archived": false,
    "language": "C++",
    "description": "The modding system for Minecraft: Bedrock Edition.",
-   "releases": 150,
-   "downloads": 106729,
-   "latest": "v26.60.13",
-   "latest_date": "2026-12-03",
+   "releases": 151,
+   "downloads": 112559,
+   "latest": "v26.60.14",
+   "latest_date": "2026-12-07",
    "first_release": "2023-12-01",
-   "commits": 3284,
+   "commits": 3289,
    "contributors": 30,
    "top": [
     [
@@ -30,7 +30,7 @@
     ],
     [
      "ShrBox",
-     990
+     993
     ],
     [
      "Lovelylavender4",
@@ -42,7 +42,7 @@
     ],
     [
      "futrime",
-     164
+     166
     ],
     [
      "Dofes",
@@ -65,17 +65,17 @@
    "archived": false,
    "language": "C++",
    "description": "The script plugin engine for LeviLamina",
-   "releases": 153,
-   "downloads": 58851,
-   "latest": "v0.23.2",
-   "latest_date": "2026-12-07",
+   "releases": 155,
+   "downloads": 60004,
+   "latest": "v0.23.4",
+   "latest_date": "2026-12-10",
    "first_release": "2024-02-04",
-   "commits": 1233,
+   "commits": 1236,
    "contributors": 21,
    "top": [
     [
      "ShrBox",
-     934
+     936
     ],
     [
      "futrime",
@@ -108,23 +108,23 @@
    ]
   },
   "LeviLauncher-Android": {
-   "stars": 770,
-   "forks": 231,
+   "stars": 800,
+   "forks": 247,
    "created": "2025-03-31",
    "archived": false,
    "language": "Java",
    "description": "The launcher for Minecraft: Bedrock Edition on Android",
-   "releases": 101,
-   "downloads": 971421,
-   "latest": "v1.7.2",
-   "latest_date": "2026-12-03",
+   "releases": 107,
+   "downloads": 1027903,
+   "latest": "v1.7.8",
+   "latest_date": "2026-12-14",
    "first_release": "2025-05-06",
-   "commits": 514,
-   "contributors": 13,
+   "commits": 546,
+   "contributors": 15,
    "top": [
     [
      "RadiantByte",
-     305
+     320
     ],
     [
      "dreamguxiang",
@@ -132,43 +132,43 @@
     ],
     [
      "futrime",
-     31
+     36
+    ],
+    [
+     "ShrBox",
+     8
+    ],
+    [
+     "indpriyanshuraj",
+     5
     ],
     [
      "alvinqid",
      3
     ],
     [
-     "indpriyanshuraj",
-     3
+     "mxhsc1",
+     2
     ],
     [
      "faizul726",
      2
-    ],
-    [
-     "Viablecobra",
-     2
-    ],
-    [
-     "AlexeiCrystal",
-     1
     ]
    ]
   },
   "LeviLauncher": {
-   "stars": 518,
-   "forks": 107,
+   "stars": 527,
+   "forks": 110,
    "created": "2025-11-13",
    "archived": false,
    "language": "Go",
    "description": "The launcher for Minecraft: Bedrock Edition on Windows and macOS",
-   "releases": 68,
-   "downloads": 265009,
+   "releases": 70,
+   "downloads": 273692,
    "latest": "v1.1.0",
    "latest_date": "2026-11-12",
    "first_release": "2025-11-13",
-   "commits": 564,
+   "commits": 579,
    "contributors": 12,
    "top": [
     [
@@ -177,11 +177,11 @@
     ],
     [
      "futrime",
-     81
+     93
     ],
     [
      "ShrBox",
-     39
+     41
     ],
     [
      "wzyyyyyyy",
@@ -247,14 +247,14 @@
    ]
   },
   "LeviOptimize": {
-   "stars": 68,
+   "stars": 67,
    "forks": 6,
    "created": "2023-12-12",
    "archived": false,
    "language": "C++",
    "description": "A performance optimization plugin for Minecraft Bedrock Server",
    "releases": 39,
-   "downloads": 9643,
+   "downloads": 10114,
    "latest": "v0.18.0",
    "latest_date": "2026-11-05",
    "first_release": "2024-01-20",
@@ -299,7 +299,7 @@
    "language": null,
    "description": "Powerful anti-cheating for LeviLamina(Bedrock Dedicated Server)",
    "releases": 66,
-   "downloads": 1590,
+   "downloads": 1610,
    "latest": "v0.18.0",
    "latest_date": "2026-11-03",
    "first_release": "2024-04-16",
@@ -344,7 +344,7 @@
    "language": "C++",
    "description": "Multi dimensions on Bedrock Dedicated Server",
    "releases": 26,
-   "downloads": 2212,
+   "downloads": 2268,
    "latest": "v0.16.0",
    "latest_date": "2026-11-18",
    "first_release": "2024-03-08",
@@ -375,13 +375,13 @@
   },
   "LeviSchematic": {
    "stars": 22,
-   "forks": 5,
+   "forks": 4,
    "created": "2026-03-17",
    "archived": false,
    "language": "C++",
    "description": "A Litematica-style building projection tool based on LeviLamina client",
    "releases": 6,
-   "downloads": 87,
+   "downloads": 132,
    "latest": "v1.2.1",
    "latest_date": "2026-11-28",
    "first_release": "2026-11-18",
@@ -410,7 +410,7 @@
    "language": "C++",
    "description": "Show crash log of LeviLamina",
    "releases": 12,
-   "downloads": 43524,
+   "downloads": 45525,
    "latest": "v1.4.0",
    "latest_date": "2026-11-02",
    "first_release": "2023-04-03",
@@ -436,18 +436,18 @@
    ]
   },
   "levilamina-mod-template": {
-   "stars": 43,
+   "stars": 42,
    "forks": 16,
    "created": "2023-11-17",
    "archived": false,
    "language": "Xmake",
-   "description": "The LeviLamina mod template",
+   "description": "The mod template for Minecraft: Bedrock Edition",
    "releases": 0,
    "downloads": 0,
    "latest": null,
    "latest_date": null,
    "first_release": null,
-   "commits": 150,
+   "commits": 151,
    "contributors": 9,
    "top": [
     [
@@ -460,7 +460,7 @@
     ],
     [
      "ShrBox",
-     26
+     27
     ],
     [
      "Dofes",
@@ -529,7 +529,7 @@
    "language": "C++",
    "description": "A legacy plugin loader for Minecraft Bedrock Dedicated Server",
    "releases": 99,
-   "downloads": 20162,
+   "downloads": 20181,
    "latest": "2.16.2",
    "latest_date": "2023-10-09",
    "first_release": "2023-07-20",
@@ -578,7 +578,7 @@
    "language": "C++",
    "description": "LLMoney, but adapted to LeviLamina",
    "releases": 46,
-   "downloads": 21169,
+   "downloads": 21373,
    "latest": "v0.23.0",
    "latest_date": "2026-11-03",
    "first_release": "2023-12-31",
@@ -611,7 +611,7 @@
    "language": "C++",
    "description": "Remote call module for LegacyScriptEngine",
    "releases": 39,
-   "downloads": 20954,
+   "downloads": 21127,
    "latest": "v0.23.0",
    "latest_date": "2026-11-03",
    "first_release": "2024-02-04",
@@ -693,7 +693,7 @@
    "language": "Go",
    "description": "Downloader for Minecraft BDS",
    "releases": 22,
-   "downloads": 28308,
+   "downloads": 28321,
    "latest": "v1.2.1",
    "latest_date": "2026-03-29",
    "first_release": "2023-02-09",
@@ -730,7 +730,7 @@
    "language": null,
    "description": "A library preloader for loading LeviLamina",
    "releases": 47,
-   "downloads": 84023,
+   "downloads": 87422,
    "latest": "v1.16.8",
    "latest_date": "2026-11-04",
    "first_release": "2023-02-04",
@@ -759,7 +759,7 @@
    "language": "C++",
    "description": "A tool to inject PreLoader to Minecraft Bedrock Dedicated Server",
    "releases": 20,
-   "downloads": 54727,
+   "downloads": 56521,
    "latest": "v3.9.3",
    "latest_date": "2026-11-06",
    "first_release": "2023-03-27",
@@ -799,17 +799,17 @@
    "archived": false,
    "language": null,
    "description": null,
-   "releases": 207,
-   "downloads": 116112,
-   "latest": "v26.60.6-server.20",
-   "latest_date": "2026-12-03",
+   "releases": 209,
+   "downloads": 122638,
+   "latest": "v26.60.6-server.21",
+   "latest_date": "2026-12-07",
    "first_release": "2024-08-07",
-   "commits": 126,
+   "commits": 127,
    "contributors": 4,
    "top": [
     [
      "ShrBox",
-     119
+     120
     ],
     [
      "RimuruChan",
@@ -1166,6 +1166,11 @@
    "2026-11-26",
    "liteldev.github.io",
    false
+  ],
+  [
+   "2026-12-12",
+   "minecraft",
+   false
   ]
  ],
  "yearly_commits": {
@@ -1179,7 +1184,7 @@
    "2023": 657,
    "2024": 1135,
    "2025": 642,
-   "2026": 850
+   "2026": 855
   }
  },
  "joined": {
@@ -1743,11 +1748,11 @@
  "people": [
   [
    "ShrBox",
-   4647
+   4676
   ],
   [
    "futrime",
-   2380
+   2425
   ],
   [
    "dreamguxiang",
@@ -1779,11 +1784,11 @@
   ],
   [
    "RadiantByte",
-   341
+   356
   ],
   [
    "KawaiiNahida",
-   313
+   314
   ],
   [
    "residua1",
@@ -1902,6 +1907,10 @@
    6
   ],
   [
+   "indpriyanshuraj",
+   5
+  ],
+  [
    "StrafeIQ",
    4
   ],
@@ -1915,6 +1924,14 @@
   ],
   [
    "alvinqid",
+   4
+  ],
+  [
+   "Long-Zixuan",
+   4
+  ],
+  [
+   "Zxwmwmwm",
    4
   ],
   [
@@ -1938,7 +1955,15 @@
    3
   ],
   [
-   "indpriyanshuraj",
+   "Viablecobra",
+   3
+  ],
+  [
+   "liNoyn",
+   3
+  ],
+  [
+   "RealBatu20",
    3
   ],
   [
@@ -1959,26 +1984,6 @@
   ],
   [
    "ambiennt",
-   2
-  ],
-  [
-   "ReallocAll",
-   2
-  ],
-  [
-   "MCBEPluginModer",
-   2
-  ],
-  [
-   "VincentX0905",
-   2
-  ],
-  [
-   "XY0797",
-   2
-  ],
-  [
-   "faizul726",
    2
   ]
  ]
