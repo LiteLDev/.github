@@ -1,27 +1,27 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-28",
  "org": {
   "name": "LeviMC",
   "public_repos": 69,
-  "followers": 518,
-  "stars": 4193,
+  "followers": 524,
+  "stars": 4271,
   "public_members": 14,
-  "contributors": 121
+  "contributors": 127
  },
  "repos": {
   "LeviLamina": {
-   "stars": 1777,
-   "forks": 143,
+   "stars": 1789,
+   "forks": 142,
    "created": "2021-01-27",
    "archived": false,
    "language": "C++",
    "description": "The modding system for Minecraft: Bedrock Edition.",
    "releases": 151,
-   "downloads": 116800,
+   "downloads": 120009,
    "latest": "v26.60.14",
    "latest_date": "2026-12-07",
    "first_release": "2023-12-01",
-   "commits": 3289,
+   "commits": 3326,
    "contributors": 30,
    "top": [
     [
@@ -30,23 +30,19 @@
     ],
     [
      "ShrBox",
-     993
+     1016
     ],
     [
      "Lovelylavender4",
-     187
+     199
     ],
     [
      "RimuruChan",
      173
     ],
     [
-     "futrime",
-     166
-    ],
-    [
      "Dofes",
-     112
+     113
     ],
     [
      "dreamguxiang",
@@ -54,7 +50,11 @@
     ],
     [
      "zimuya4153",
-     63
+     64
+    ],
+    [
+     "xiaoqch",
+     45
     ]
    ]
   },
@@ -66,7 +66,7 @@
    "language": "C++",
    "description": "The script plugin engine for LeviLamina",
    "releases": 155,
-   "downloads": 61171,
+   "downloads": 61458,
    "latest": "v0.23.4",
    "latest_date": "2026-12-10",
    "first_release": "2024-02-04",
@@ -78,16 +78,16 @@
      936
     ],
     [
-     "futrime",
-     140
-    ],
-    [
      "xiaoqch",
      60
     ],
     [
      "zimuya4153",
      22
+    ],
+    [
+     "futrime",
+     18
     ],
     [
      "OEOTYAN",
@@ -108,14 +108,14 @@
    ]
   },
   "LeviLauncher-Android": {
-   "stars": 822,
-   "forks": 256,
+   "stars": 863,
+   "forks": 280,
    "created": "2025-03-31",
    "archived": false,
    "language": "Java",
    "description": "The launcher for Minecraft: Bedrock Edition on Android",
    "releases": 107,
-   "downloads": 1062335,
+   "downloads": 1091944,
    "latest": "v1.7.8",
    "latest_date": "2026-12-14",
    "first_release": "2025-05-06",
@@ -157,18 +157,18 @@
    ]
   },
   "LeviLauncher": {
-   "stars": 539,
-   "forks": 119,
+   "stars": 559,
+   "forks": 118,
    "created": "2025-11-13",
    "archived": false,
    "language": "Go",
    "description": "The launcher for Minecraft: Bedrock Edition on Windows and macOS",
    "releases": 70,
-   "downloads": 279730,
+   "downloads": 288004,
    "latest": "v1.1.0",
    "latest_date": "2026-11-12",
    "first_release": "2025-11-13",
-   "commits": 582,
+   "commits": 584,
    "contributors": 12,
    "top": [
     [
@@ -177,7 +177,7 @@
     ],
     [
      "futrime",
-     96
+     97
     ],
     [
      "ShrBox",
@@ -185,7 +185,7 @@
     ],
     [
      "wzyyyyyyy",
-     11
+     12
     ],
     [
      "neverforward",
@@ -247,14 +247,14 @@
    ]
   },
   "LeviOptimize": {
-   "stars": 66,
+   "stars": 67,
    "forks": 6,
    "created": "2023-12-12",
    "archived": false,
    "language": "C++",
    "description": "A performance optimization plugin for Minecraft Bedrock Server",
    "releases": 39,
-   "downloads": 10458,
+   "downloads": 10732,
    "latest": "v0.18.0",
    "latest_date": "2026-11-05",
    "first_release": "2024-01-20",
@@ -275,7 +275,7 @@
     ],
     [
      "futrime",
-     10
+     7
     ],
     [
      "zimuya4153",
@@ -286,7 +286,7 @@
      2
     ],
     [
-     "residua1",
+     "linnerthefish",
      1
     ]
    ]
@@ -299,7 +299,7 @@
    "language": null,
    "description": "Powerful anti-cheating for LeviLamina(Bedrock Dedicated Server)",
    "releases": 66,
-   "downloads": 1624,
+   "downloads": 1639,
    "latest": "v0.18.0",
    "latest_date": "2026-11-03",
    "first_release": "2024-04-16",
@@ -311,15 +311,15 @@
      77
     ],
     [
-     "futrime",
-     12
-    ],
-    [
      "KawaiiNahida",
      5
     ],
     [
-     "residua1",
+     "futrime",
+     5
+    ],
+    [
+     "linnerthefish",
      4
     ],
     [
@@ -344,7 +344,7 @@
    "language": "C++",
    "description": "Multi dimensions on Bedrock Dedicated Server",
    "releases": 26,
-   "downloads": 2445,
+   "downloads": 2481,
    "latest": "v0.16.0",
    "latest_date": "2026-11-18",
    "first_release": "2024-03-08",
@@ -361,7 +361,7 @@
     ],
     [
      "futrime",
-     14
+     6
     ],
     [
      "Dofes",
@@ -374,14 +374,14 @@
    ]
   },
   "LeviSchematic": {
-   "stars": 22,
+   "stars": 23,
    "forks": 4,
    "created": "2026-03-17",
    "archived": false,
    "language": "C++",
    "description": "A Litematica-style building projection tool based on LeviLamina client",
    "releases": 6,
-   "downloads": 148,
+   "downloads": 178,
    "latest": "v1.2.1",
    "latest_date": "2026-11-28",
    "first_release": "2026-11-18",
@@ -410,7 +410,7 @@
    "language": "C++",
    "description": "Show crash log of LeviLamina",
    "releases": 12,
-   "downloads": 47161,
+   "downloads": 48991,
    "latest": "v1.4.0",
    "latest_date": "2026-11-02",
    "first_release": "2023-04-03",
@@ -426,12 +426,12 @@
      8
     ],
     [
-     "futrime",
-     8
-    ],
-    [
      "RimuruChan",
      7
+    ],
+    [
+     "futrime",
+     2
     ]
    ]
   },
@@ -451,10 +451,6 @@
    "contributors": 9,
    "top": [
     [
-     "futrime",
-     61
-    ],
-    [
      "OEOTYAN",
      29
     ],
@@ -465,6 +461,10 @@
     [
      "Dofes",
      8
+    ],
+    [
+     "futrime",
+     7
     ],
     [
      "RimuruChan",
@@ -505,7 +505,7 @@
     ],
     [
      "futrime",
-     42
+     5
     ],
     [
      "dmblock",
@@ -529,12 +529,12 @@
    "language": "C++",
    "description": "A legacy plugin loader for Minecraft Bedrock Dedicated Server",
    "releases": 99,
-   "downloads": 20207,
+   "downloads": 20232,
    "latest": "2.16.2",
    "latest_date": "2023-10-09",
    "first_release": "2023-07-20",
    "commits": 3792,
-   "contributors": 33,
+   "contributors": 32,
    "top": [
     [
      "dreamguxiang",
@@ -578,7 +578,7 @@
    "language": "C++",
    "description": "LLMoney, but adapted to LeviLamina",
    "releases": 46,
-   "downloads": 21765,
+   "downloads": 21887,
    "latest": "v0.23.0",
    "latest_date": "2026-11-03",
    "first_release": "2023-12-31",
@@ -611,7 +611,7 @@
    "language": "C++",
    "description": "Remote call module for LegacyScriptEngine",
    "releases": 39,
-   "downloads": 21352,
+   "downloads": 21466,
    "latest": "v0.23.0",
    "latest_date": "2026-11-03",
    "first_release": "2024-02-04",
@@ -624,7 +624,7 @@
     ],
     [
      "futrime",
-     7
+     5
     ],
     [
      "engsr6982",
@@ -693,7 +693,7 @@
    "language": "Go",
    "description": "Downloader for Minecraft BDS",
    "releases": 22,
-   "downloads": 28328,
+   "downloads": 28338,
    "latest": "v1.2.1",
    "latest_date": "2026-03-29",
    "first_release": "2023-02-09",
@@ -706,7 +706,7 @@
     ],
     [
      "futrime",
-     18
+     4
     ],
     [
      "KawaiiNahida",
@@ -724,13 +724,13 @@
   },
   "PreLoader": {
    "stars": 8,
-   "forks": 0,
+   "forks": 1,
    "created": "2023-01-25",
    "archived": false,
    "language": null,
    "description": "A library preloader for loading LeviLamina",
    "releases": 47,
-   "downloads": 89986,
+   "downloads": 94164,
    "latest": "v1.16.8",
    "latest_date": "2026-11-04",
    "first_release": "2023-02-04",
@@ -759,7 +759,7 @@
    "language": "C++",
    "description": "A tool to inject PreLoader to Minecraft Bedrock Dedicated Server",
    "releases": 20,
-   "downloads": 57998,
+   "downloads": 59462,
    "latest": "v3.9.3",
    "latest_date": "2026-11-06",
    "first_release": "2023-03-27",
@@ -780,7 +780,7 @@
     ],
     [
      "futrime",
-     4
+     2
     ],
     [
      "KawaiiNahida",
@@ -794,22 +794,22 @@
   },
   "bedrock-runtime-data": {
    "stars": 19,
-   "forks": 1,
+   "forks": 2,
    "created": "2024-08-07",
    "archived": false,
    "language": null,
    "description": null,
-   "releases": 209,
-   "downloads": 126719,
-   "latest": "v26.60.6-server.21",
-   "latest_date": "2026-12-07",
+   "releases": 213,
+   "downloads": 132343,
+   "latest": "v26.60.6-server.23",
+   "latest_date": "2026-12-26",
    "first_release": "2024-08-07",
-   "commits": 127,
+   "commits": 129,
    "contributors": 4,
    "top": [
     [
      "ShrBox",
-     120
+     122
     ],
     [
      "RimuruChan",
@@ -1184,16 +1184,12 @@
    "2023": 657,
    "2024": 1135,
    "2025": 642,
-   "2026": 855
+   "2026": 892
   }
  },
  "joined": {
   "ShrBox": [
    "2021-01-27",
-   "LiteLoaderBDS"
-  ],
-  "futrime": [
-   "2022-08-27",
    "LiteLoaderBDS"
   ],
   "dreamguxiang": [
@@ -1203,6 +1199,10 @@
   "OEOTYAN": [
    "2022-05-26",
    "LiteLoaderBDS"
+  ],
+  "futrime": [
+   "2026-10-17",
+   "LeviLamina"
   ],
   "yqs112358": [
    "2021-03-27",
@@ -1232,12 +1232,12 @@
    "2021-06-26",
    "LiteLoaderBDS"
   ],
-  "residua1": [
+  "linnerthefish": [
    "2022-03-06",
    "LiteLoaderBDS"
   ],
   "Lovelylavender4": [
-   "2026-08-13",
+   "2026-09-04",
    "LeviLamina"
   ],
   "Dofes": [
@@ -1312,16 +1312,6 @@
    "e9d7ef8f7cc96b50ae5d44ad5c46a58645a98544b7ddb7de",
    "dbd8d96a5cb7c1a4d05f48a867419d885aad7931acd7b6df"
   ],
-  "futrime": [
-   "00000007070760394a974266a7969c603a49070707000000",
-   "080808bdb7b8c8809dd0638ad37a94c32b64aa7b8d080808",
-   "676666e7d0d6f0d4daf8d6d8f5c4c8f3cdcee1c0c5625b5d",
-   "917176dcbfcae9babff5cacbf4babedda0a2eaaab1a88b8e",
-   "a77e83d19dabecb6bbecc2c3e6b7b9ada7a0e9959db29193",
-   "6b645ed1b7a7dfbbbccfa39ffbefe9eccbc7aba3af616a6b",
-   "0b0b0bb89e9deececed7c8cbddacacc4a1a78d98a00b0b0b",
-   "0000000c0c0c767677898e939e9ba26663660c0c0c000000"
-  ],
   "dreamguxiang": [
    "e8e8e8e8e8e8e6e6e3dddddac3c2bdc9c8c3e1e1e1e8e8e7",
    "e8e8e8e8e8e8e2e4e0b7aea4b0afa4babaafc0c1b6e6e6e6",
@@ -1341,6 +1331,16 @@
    "282b2e59594f25262823252828282c2e2e31595a52383a3f",
    "23252828292a4e4d4346443c4f4d4356564d32333536373c",
    "21232520222421212323252629282b2a2a2d2b2d2f303135"
+  ],
+  "futrime": [
+   "00000007070760394a974266a7969c603a49070707000000",
+   "080808bdb7b8c8809dd0638ad37a94c32b64aa7b8d080808",
+   "676666e7d0d6f0d4daf8d6d8f5c4c8f3cdcee1c0c5625b5d",
+   "917176dcbfcae9babff5cacbf4babedda0a2eaaab1a88b8e",
+   "a77e83d19dabecb6bbecc2c3e6b7b9ada7a0e9959db29193",
+   "6b645ed1b7a7dfbbbccfa39ffbefe9eccbc7aba3af616a6b",
+   "0b0b0bb89e9deececed7c8cbddacacc4a1a78d98a00b0b0b",
+   "0000000c0c0c767677898e939e9ba26663660c0c0c000000"
   ],
   "yqs112358": [
    "fffffffffffffcfcfcf8f8f8fdfdfdffffffffffffffffff",
@@ -1363,14 +1363,14 @@
    "98b0ab729cc0498ad8475663545d696e7c819fb9b1a2bcb4"
   ],
   "RimuruChan": [
-   "2d3341323744393b4830717c2687926a757d2a59621c2d36",
-   "333a4a61697f9fa4bc7c8091459ba92593a055a7af1b2932",
-   "7d8092d8dcece6e9f7ebeefa9c9fac5ea0af54858e4b5f64",
-   "b9bccdebeffaf0f0f7edecf4e3e7f6babdc96297a7395862",
-   "e3e6f6f0eaf0a09993f1eef2f0f1f9f0f4fd898d9c272b37",
-   "e1e4f5efe9edfff2e7fcf1e9b9b2adeaecf7b8bcc52e323c",
-   "c7a2b1e1d9df93787ef2e8e1decfcce7e7f2d6dae940454d",
-   "c6a1b3b65465342b37cb99a0e4e4f3daddeda2a5b530343c"
+   "13255f223370484c753a51a32336653550771d4377102153",
+   "172351343960273a66436395778ebb437ba7325c85101d4c",
+   "38406d4851837f87b3a09bc5b0a5c38e92ac2232671b295c",
+   "8187b4a79fbcc7b1bfd0aeb4d0a8a9a9989d1f2c5c363d65",
+   "8f91bdc3b3c2cfabb1f0bea5d9b7a5998c994c588c857c9d",
+   "bda4baa68fadbf6874c96a6dc5afada59da190878e5d648d",
+   "a59cbdddb0af87637b715373baa5a8747e8f50658f606da1",
+   "b3394cad3344c34d57aa4e5b824f6a55649a8486b18c85ab"
   ],
   "Pd233": [
    "bddcd4d7ece2ebf9f1edf6f0d4e4e0b7d0d3c0d9dcd5e5e1",
@@ -1412,15 +1412,15 @@
    "8a7e81b9a4a0dfbbb2d4a899da9d7db89188a9909074788d",
    "5b5462717276dfc1b0bab8a1c9a96ee1c1b2efbda4d6b1a8"
   ],
-  "residua1": [
-   "d2dee3f5f9f8dee3e6dfe4e7dde7e8d9e3e4f9fcfde7e9eb",
-   "dce3e6e6edefe8eff2e2e8ebeaf0f2e3e9ecd9e1e5d9e0e5",
-   "e5eaedeff4f4cad6dbe2e9ebfcfdfbdce5e9e9eff0eef3f5",
-   "e3eef0d5dfe4edf1f0dde5e8e3edf1dfe8eccddbe1e9eeef",
-   "dfe5e9e7edf1e0e7ead9e5ecc9d4dfe8eaeee4ecefe3eaec",
-   "e6eceee4e9ecd8e0e4eceff0dce3e6dce4e6e2eaecdee5e7",
-   "eef3f3e3edeed8e2e7e5eaeed4dde3e9eff2d8e4e7e6edee",
-   "f4f9fbd1dae0dfe9edbdcbd8dee7ede5eaedeff2f4e1e9ed"
+  "linnerthefish": [
+   "fcfefceeead7f3efe2fffffbfefefcfdfefaf2ede1f7f7ef",
+   "fcfaf4f7ede0cfc6bcb4b5bbc3c7cddfdcdaebe6daf9f2e1",
+   "f5efdbebcda3a097979da1ab968f8c808590c6beb5e6cfae",
+   "e1c39bd0936aa482808a8a9885808a675c67896f70ae978c",
+   "d5d6d7e3d5c1ccb2a0d3d5d3c5bab3ab9688e5b685f5c089",
+   "e9e3d2ebdbc4e4c7accdbfc2c2acabddb182f1be7cf5bd82",
+   "e7e0d5d3b17bcab6acd1ccced8d3d2c8a575deb06deac38c",
+   "ebf5fae9d7bdaba09dded1cdbdbabfbcb4b7eac58ff1d49f"
   ],
   "Lovelylavender4": [
    "fdfefefbfcfbdfe1e1bfcedac3cfd9d9dddff9f7f5fffefc",
@@ -1443,14 +1443,14 @@
    "c2bec15f6468967b756452532b24326d57554d4a4a8f868f"
   ],
   "zimuya4153": [
-   "fffffffffffffffffffffffffffffffffffffffffffefefe",
-   "ffffffffffffffffffffffffffffffffffffffffffffffff",
-   "fffffffdfdfdfaf8faf7f4f6f8fafafbfdfdffffffffffff",
-   "fffffffcfcfcf4f1f3f0edeff3f0f1efecedfbfafaffffff",
-   "fdfffff1eef0e9e6e4efe6e6f3e6e3e1d7ddf7f7f4fffffc",
-   "fbf9faf2eaeee0d3d5eeded7e1d0cedad6dadbdbdefbfbfc",
-   "fafafaf6f6f6f2f2f2f4f4f3f0ecedece8ead3d1d9f4f3f5",
-   "fffffffffffffffffffffffffefffffefffffefefbfdfcfd"
+   "dfd8e3d0c4dacbbad2cfbcd6d0bdd7d9c7e1ead5eae4d0e5",
+   "d0c1dbdfcde6d0b4c59d88a1d6c1d8d8c5dfdecae0e7d0e6",
+   "e1ccd9e4cddafad5dcdec4d7ebd6e4e1cce1d1bcd4ddc7df",
+   "f3dfe3ebd5ddffebeefff1f3fcebefc3adb9cebad1dbcde4",
+   "f9e5e5f6e0e4fdecf2ffeff1fee1e5b790bdac9ab4d3c7df",
+   "edd5dce5cad5f9e6ecfcebeff6d8dde6c9dbdbc6ddd0bdd6",
+   "f8e3e6f1cfd7edcad3eacdd8edd6e4e9d4e7dbc7dedac7e1",
+   "feebefefdadfddc3d2d8c3dddecae1decbe1dac6e2ccb9d8"
   ],
   "moxisuki": [
    "8f73508e704b6e54375744305a46328b745998836e9e8e81",
@@ -1692,15 +1692,15 @@
    "b46c44a1623d9d5f3c9e603dac6841a5653fa76440a3633e",
    "b66e45a3633eb36c449d5f3cb56d45a6643faa6740b77956"
   ],
-  "indpriyanshuraj": [
-   "060606220f02411e02532203482607471f04221002060606",
-   "2510032e16013a1a08542d0e612305603a05301e07200f03",
-   "63240e3d12002515022a13083a140231160335180c64290b",
-   "4f372c3b2e0c3d3004431d065a4329633b19372b1e354144",
-   "4932202a27038c4905773e13737e4830731f072117362b23",
-   "322a0e442c01733905a167353646152d410c232527122617",
-   "0c15033c2b028d410774411365441d3227060e1e0a071704",
-   "0606060915032023012820022923021f29020a1803060606"
+  "liNoyn": [
+   "f2f2e5f0f0e3e4e2d4e0ddcfccc4b5c4bcb2f2f1e4f2f1e4",
+   "f2f2e5e3e0d3dddacddedbcce7e4cdd1cab8e3e0d3f1f1e4",
+   "cbc5b8dbd7cadddacddcd6c3d9cfbecec6b4d6cfc0f1f1e4",
+   "b9baa3dbd8cbbcb2a4d7d2c0decfc6d4c4b9e3dfceeff0e1",
+   "c9ddb8998d8984736dd5ceb9cabeb6ac9f91e1e1cbdbe4ca",
+   "cce1bbbbb3a8c7beb5d3cdc2d6d0c3aea592e7e9d4dae3c9",
+   "c1ceb2cbc3b8d3cdc2d9d5c9d9d4c8a29382ced3b5969b8b",
+   "a79f9ad8d4c8c6bdb4d8d3c7dbd7cb83776f6e5655867b77"
   ]
  },
  "release_marks": [
@@ -1748,11 +1748,7 @@
  "people": [
   [
    "ShrBox",
-   4677
-  ],
-  [
-   "futrime",
-   2468
+   4708
   ],
   [
    "dreamguxiang",
@@ -1761,6 +1757,10 @@
   [
    "OEOTYAN",
    1693
+  ],
+  [
+   "futrime",
+   1333
   ],
   [
    "yqs112358",
@@ -1791,20 +1791,20 @@
    314
   ],
   [
-   "residua1",
+   "linnerthefish",
    262
   ],
   [
    "Lovelylavender4",
-   248
+   260
   ],
   [
    "Dofes",
-   243
+   244
   ],
   [
    "zimuya4153",
-   201
+   202
   ],
   [
    "moxisuki",
@@ -1844,7 +1844,7 @@
   ],
   [
    "wzyyyyyyy",
-   35
+   36
   ],
   [
    "leoweyr",
@@ -1903,6 +1903,14 @@
    7
   ],
   [
+   "liNoyn",
+   7
+  ],
+  [
+   "Zxwmwmwm",
+   7
+  ],
+  [
    "indpriyanshuraj",
    6
   ],
@@ -1911,11 +1919,11 @@
    6
   ],
   [
-   "liNoyn",
+   "Long-Zixuan",
    5
   ],
   [
-   "Zxwmwmwm",
+   "fABsonSwitch",
    5
   ],
   [
@@ -1932,10 +1940,6 @@
   ],
   [
    "alvinqid",
-   4
-  ],
-  [
-   "Long-Zixuan",
    4
   ],
   [
@@ -1980,10 +1984,6 @@
   ],
   [
    "Milvona",
-   2
-  ],
-  [
-   "n15421",
    2
   ]
  ]
